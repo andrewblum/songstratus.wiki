@@ -1,1 +1,1 @@
-+ [MVP list(mvp-list)
++ [MVP list](mvp-list)
