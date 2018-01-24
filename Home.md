@@ -1,1 +1,1 @@
-Welcome to the songstratus wiki!
++ [MVP list(mvp-list)
