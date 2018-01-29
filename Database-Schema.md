@@ -1,8 +1,23 @@
 ## `users`
 | column name        | data type          | details  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| id     | integer | not null |
+| username      | string     |   not null |
+| img_url | string | not null |
+| password_digest      | string     |   not null |
+| session_token     | string     |   not null |
+| created_at | datetime | not null | 
+| updated_at | datetime | not null | 
 
 ## `songs`
+
+| column name        | data type          | details  |
+| ------------- |:-------------:| -----:|
+| id     | integer | not null |
+| user_id     | integer | not null |
+| title      | string     |   not null |
+| img_url | string | not null |
+| artist      | string     |   not null |
+| year    | string     |   not null |
+| created_at | datetime | not null | 
+| updated_at | datetime | not null | 
