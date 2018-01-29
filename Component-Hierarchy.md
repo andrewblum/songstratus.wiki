@@ -13,21 +13,20 @@
 * * * State: session
 
 ## Song
-Route: /#/songs/:songId
-State: 
+* Route: /#/songs/:songId
 * SongShowContainer + SongShow
-State: ui, users[userId], songs[:songId]
+* * State: ui, users[userId], songs[:songId]
 
 ## Session
 * SessionFormContainer + SessionForm
 * * Route: /#/login and /#/signup 
-* * State: errors.sessionForm
+* * *State: errors.sessionForm
 
 ## User
-Route: /#/users/:userId
+* Route: /#/users/:userId
 * UserShowContainer + UserShow
 * SmallSongShowContainer + SmallSongShow
-State: ui, users[userId], songs[:songId]
+* State: ui, users[userId], songs[:songId]
 
 ## Upload 
 * UploadForm
