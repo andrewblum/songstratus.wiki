@@ -4,29 +4,33 @@
 * * * NavBar
 * * * MainPage
 * * * Footer (Player)
+* * * * (Unsure what the player will require)
 
-Main page 
-Nav
-Search 
-Song index 
-Footer MP3 player 
+## NavBar 
+* NavBar 
+* Components: 
+* * SessionButtonsContainer + SessionButtons
+* * * State: session
 
+## Song
+Route: /#/songs/:songId
+State: 
+* SongShowContainer + SongShow
+State: ui, users[userId], songs[:songId]
 
-Artist page
-Nav/Search 
-Song index 
-Song show 
-Footer MP3 player 
-Likes panel
-Followers panel 
-(Tracks / albums / playlists / reposts tabs?)
+## Session
+* SessionFormContainer + SessionForm
+* * Route: /#/login and /#/signup 
+* * State: errors.sessionForm
 
+## User
+Route: /#/users/:userId
+* UserShowContainer + UserShow
+* SmallSongShowContainer + SmallSongShow
+State: ui, users[userId], songs[:songId]
 
-Song page 
-Nav/Search 
-Art
-Likes
-Waveform 
-Comments 
-Footer MP3 player 
-Artist panel 
+## Upload 
+* UploadForm
+* * Router: /#/upload 
+* * State: errors.UploadForm
+
