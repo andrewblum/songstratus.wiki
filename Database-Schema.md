@@ -1,7 +1,7 @@
 ## `users`
 | column name        | data type          | details  |
 | ------------- |:-------------:| -----:|
-| id     | integer | not null |
+| id     | integer | not null, primary key |
 | username      | string     |   not null |
 | img_url | string | not null |
 | password_digest      | string     |   not null |
@@ -13,8 +13,8 @@
 
 | column name        | data type          | details  |
 | ------------- |:-------------:| -----:|
-| id     | integer | not null |
-| user_id     | integer | not null |
+| id     | integer | not null, primary key |
+| user_id     | integer | not null, foreign key |
 | title      | string     |   not null |
 | img_url | string | not null |
 | artist      | string     |   not null |
