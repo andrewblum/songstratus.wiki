@@ -1,8 +1,8 @@
-{ 
-entities: {
-songs: {
-id: 10,
-user_id: 1,
+{   
+entities: { . 
+songs: { . 
+id: 10,     
+user_id: 1,    
 title: "Barbary Coast",
 artist: "Conor Oberst",
 year: 2016}}
