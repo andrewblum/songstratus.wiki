@@ -1,35 +1,35 @@
 ## Functional Component Hierarchy
-* Root
-* * App
-* * * NavBar
-* * * MainPage
-* * * Footer (Player)
+* `Root`
+* * `App`
+* * * `NavBar`
+* * * `MainPage`
+* * * `Footer` (Player)
 * * * * (Unsure what the player will require)
 
 ## NavBar 
-* NavBar 
+* `NavBar` 
 * Components: 
-* * SessionButtonsContainer + SessionButtons
-* * * State: session
+* * `SessionButtonsContainer` + `SessionButtons`
+* * * State: `session`
 
 ## Song
-* Route: /#/songs/:songId
-* SongShowContainer + SongShow
-* * State: ui, users[userId], songs[:songId]
+* Route: `/#/songs/:songId`
+* `SongShowContainer` + `SongShow`
+* * State: `ui`, `users[userId]`, `songs[:songId]`
 
 ## Session
-* SessionFormContainer + SessionForm
-* * Route: /#/login and /#/signup 
-* * *State: errors.sessionForm
+* `SessionFormContainer` + `SessionForm`
+* * Route: `/#/login` and `/#/signup `
+* * *State: `errors.sessionForm`
 
 ## User
-* Route: /#/users/:userId
-* UserShowContainer + UserShow
-* SmallSongShowContainer + SmallSongShow
-* State: ui, users[userId], songs[:songId]
+* Route: `/#/users/:userId`
+* `UserShowContainer` + `UserShow`
+* `SmallSongShowContainer` + `SmallSongShow`
+* State: `ui`, `users[userId]`, `songs[:songId]`
 
 ## Upload 
-* UploadForm
-* * Router: /#/upload 
-* * State: errors.UploadForm
+* `UploadForm`
+* * Router:` /#/upload `
+* * State: `errors.UploadForm`
 
