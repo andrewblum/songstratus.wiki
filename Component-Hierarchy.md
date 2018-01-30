@@ -2,25 +2,25 @@
 * `Root`
   * `App`
     * `NavBar`
-* * * `MainPage`
-* * * `Footer` (Player)
-* * * * (Unsure what the player will require)
+    * `MainPage`
+    * `Footer` (Player)
+      * (Unsure what the player will require)
 
 ## NavBar 
 * `NavBar` 
 * Components: 
-* * `SessionButtonsContainer` + `SessionButtons`
-* * * State: `session`
+  * `SessionButtonsContainer` + `SessionButtons`
+    * State: `session`
 
 ## Song
 * Route: `/#/songs/:songId`
 * `SongContainer` + `Song`
-* * State: `ui`, `users[userId]`, `songs[:songId]`
+  * State: `ui`, `users[userId]`, `songs[:songId]`
 
 ## Session
 * `SessionFormContainer` + `SessionForm`
-* * Route: `/#/login` and `/#/signup `
-* * *State: `errors.sessionForm`
+  * Route: `/#/login` and `/#/signup `
+  * *State: `errors.sessionForm`
 
 ## User
 * Route: `/#/users/:userId`
@@ -30,6 +30,6 @@
 
 ## Upload 
 * `UploadForm`
-* * Router:` /#/upload `
-* * State: `errors.UploadForm`
+  * Router:` /#/upload `
+  * State: `errors.UploadForm`
 
