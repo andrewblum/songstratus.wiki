@@ -1,7 +1,7 @@
 ## Functional Component Hierarchy
 * `Root`
-* * `App`
-* * * `NavBar`
+  * `App`
+    * `NavBar`
 * * * `MainPage`
 * * * `Footer` (Player)
 * * * * (Unsure what the player will require)
