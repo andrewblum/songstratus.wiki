@@ -16,6 +16,5 @@
 ## Frontend Routes 
 * `/login`
 * `/signup`
-* `/upload `
 * `/users/:userId`
 * `/songs/:songId`
