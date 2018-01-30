@@ -24,7 +24,7 @@
 
 ## User
 * Route: `/#/users/:userId`
-* `UserShowContainer` + `UserShow`
+* `UserContainer` + `User`
 * `SmallSongContainer` + `SmallSong`
 * State: `ui`, `users[userId]`, `songs[:songId]`
 
