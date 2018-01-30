@@ -4,7 +4,7 @@ SongStratus is a SoundCloud clone that allows users to listen to, upload, and co
 
 ###  2. New Account creation, login, guest/demo login (2 days)
 
-###  3. User pages (2 Day)
+###  3. User pages (1 Day)
 * Users have a page showing their songs and info
 ###  4. Song CRUD (2 days)
 * Users can upload songs
