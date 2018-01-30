@@ -13,7 +13,7 @@ entities: {
     1: {
       id: 1,
       username: "conor",
-      cover_art_url: "url.com"
+      album_image_url: "url.com"
     }
   }
   ui: {
@@ -27,6 +27,6 @@ entities: {
     currentUser: {
       id: 1,
       username: "conor",
-      avatar_url: "url.com" }
+      profile_image_url: "url.com" }
     }
 }
