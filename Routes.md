@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users/:id` - view user 
+* `GET /api/users` - view user 
 * `POST /api/users/` - sign up
 ### `session`
 * `POST /api/session` - log in
