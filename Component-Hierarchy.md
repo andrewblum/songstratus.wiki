@@ -14,7 +14,7 @@
 
 ## Song
 * Route: `/#/songs/:songId`
-* `SongShowContainer` + `SongShow`
+* `SongContainer` + `Song`
 * * State: `ui`, `users[userId]`, `songs[:songId]`
 
 ## Session
@@ -25,7 +25,7 @@
 ## User
 * Route: `/#/users/:userId`
 * `UserShowContainer` + `UserShow`
-* `SmallSongShowContainer` + `SmallSongShow`
+* `SmallSongContainer` + `SmallSong`
 * State: `ui`, `users[userId]`, `songs[:songId]`
 
 ## Upload 
