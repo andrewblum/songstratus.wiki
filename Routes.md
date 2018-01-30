@@ -9,7 +9,7 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 ### `songs`
-* `POST /api/songs` - add song 
+* `POST /api/songs/upload` - add song 
 * `GET /api/songs/:id` - get song 
 
 
