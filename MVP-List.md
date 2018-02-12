@@ -16,4 +16,4 @@ SongStratus is a SoundCloud clone that allows users to listen to, upload, and co
 
 
 Bonus: Wave Forms
-
+Bonus: Song Pages 
